@@ -1,0 +1,64 @@
+! Nugget Browser bundled fallback list
+! Title: Nugget Browser bundled (always-on, offline first-run rules)
+! A small curated set of ubiquitous ad/tracker endpoints and generic
+! cosmetic selectors. Full coverage comes from the downloadable lists
+! (EasyList / EasyPrivacy / uBlock filters) — see Privacy settings.
+! Syntax: https://easylist.to/pages/writing-easylist-syntax.html
+!
+! --- Major ad networks / syndication ---
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||googletagservices.com^
+||amazon-adsystem.com^
+||adnxs.com^
+||criteo.com^
+||pubmatic.com^
+||rubiconproject.com^
+||taboola.com^
+||outbrain.com^
+||smartadserver.com^
+||yieldmo.com^
+||moatads.com^
+||adsafeprotected.com^
+!
+! --- Analytics / tracking pixels ---
+||google-analytics.com^
+||connect.facebook.net^$script
+||www.facebook.com^$third-party,xmlhttprequest
+||scorecardresearch.com^
+||quantserve.com^
+||hotjar.com^
+||mixpanel.com^
+||segment.com^
+||segment.io^
+||amplitude.com^
+||fullstory.com^
+||clarity.ms^
+||bat.bing.com^$third-party
+||snapkit.com^
+||tiktok.com^$third-party,xmlhttprequest
+!
+! --- Common in-page ad/tracker script + endpoint patterns ---
+/*doubleclick*
+*googlesyndication*
+*adsbygoogle*
+*pagead2.googlesyndication*
+*/gpt.js*
+*prebid*.js*
+*ad-banner*
+*adservice*
+*touch*ads*
+!
+! --- Generic cosmetic hiding (every site) ---
+##ins.adsbygoogle
+##.ad-slot
+##.adsbygoogle
+##.ad-banner
+##.ad-container
+##.ad-wrapper
+##.sponsored-content
+##[class*="ad-banner"]
+##[id*="google_ads"]
+##iframe[src*="doubleclick"]
+##iframe[src*="googlesyndication"]

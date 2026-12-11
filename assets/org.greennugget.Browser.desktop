@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Application
+Name=Nugget Browser
+GenericName=Web Browser
+Comment=GreenNugget's privacy-first web browser with built-in ad and tracker blocking
+Exec=nugget-browser %U
+Icon=org.greennugget.Browser
+Terminal=false
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;application/x-extension-html;x-scheme-handler/http;x-scheme-handler/https;
+Keywords=browser;web;internet;privacy;adblock;
+StartupWMClass=org.greennugget.Browser
+StartupNotify=true
+Actions=new-tab;new-private-window;
+
+[Desktop Action new-tab]
+Name=New Tab
+Exec=nugget-browser about:nugget
+
+[Desktop Action new-private-window]
+Name=New Private Window
+Exec=nugget-browser --private about:nugget

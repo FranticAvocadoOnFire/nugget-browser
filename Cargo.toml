@@ -1,0 +1,24 @@
+[package]
+name = "nugget-browser"
+version = "0.1.0"
+edition = "2021"
+description = "Nugget Browser — GreenNugget's privacy-first browser (Rust/WebKitGTK shell, blueprint §7) with built-in ad/tracker blocking"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+gtk = "0.19"
+webkit2gtk = { version = "3.1.0", features = ["v2_40"] }
+glib = "0.22"
+gio = "0.22"
+glib-sys = "0.22"
+gobject-sys = "0.22"
+gio-sys = "0.22"
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", features = ["rustls"] }
+url = "2"
+regex = "1"
+
+[profile.release]
+opt-level = 2

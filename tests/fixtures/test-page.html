@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>fixture-loading</title>
+<!-- External "ad" script: blocked in the filtered run, loaded in the control run. -->
+<script src="/ads/widget-xyz.js"></script>
+<div class="fixture-ad-slot" id="adslot">AD SLOT</div>
+<script>
+  var adLoaded = !!window.__adLoaded;
+  var hidden = window.getComputedStyle(document.getElementById('adslot')).display === 'none';
+  document.title = 'NUGGETTEST:' + (adLoaded ? 'AD_LOADED' : 'AD_BLOCKED') + ':' + (hidden ? 'COSMETIC_HIDDEN' : 'COSMETIC_VISIBLE');
+</script>
